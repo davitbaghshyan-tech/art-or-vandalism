@@ -1,0 +1,11 @@
+.main {
+  min-height: 70vh;
+  display: flex; flex-direction: column; justify-content: center;
+  max-width: 1150px; margin: 0 auto; padding: 7rem 1.2rem 3rem;
+}
+.title {
+  margin: 0 0 .6rem;
+  font-family: var(--font-display), Impact, "Arial Narrow", sans-serif;
+  font-weight: 400; text-transform: uppercase;
+  font-size: clamp(3rem, 12vw, 7rem);
+}

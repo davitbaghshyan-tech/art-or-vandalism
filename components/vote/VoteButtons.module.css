@@ -1,0 +1,66 @@
+.wrap {
+  display: grid;
+  gap: 1rem;
+}
+.question {
+  margin: 0;
+  color: #8c8c92;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  width: 100%;
+  min-height: 92px;
+  padding: 1.1rem 1.4rem;
+  color: #111;
+  border: 2.5px solid #111;
+  border-radius: 12px;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.art {
+  background: var(--pink);
+  box-shadow: 0 0 18px rgba(255, 46, 147, 0.5);
+}
+.van {
+  background: #00e5ff;
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.4);
+}
+.btn:hover:not(:disabled),
+.btn:focus-visible {
+  transform: translateY(-3px);
+  outline: none;
+}
+.art:hover:not(:disabled),
+.art:focus-visible {
+  box-shadow: 0 0 28px rgba(255, 46, 147, 0.85);
+}
+.van:hover:not(:disabled),
+.van:focus-visible {
+  box-shadow: 0 0 28px rgba(0, 229, 255, 0.8);
+}
+.btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.99);
+}
+.btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+.big {
+  font-family: var(--font-display), Impact, sans-serif;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1;
+  letter-spacing: 0.03em;
+}
+.small {
+  font-weight: 700;
+  font-size: 0.92rem;
+}

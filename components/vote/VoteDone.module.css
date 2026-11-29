@@ -1,0 +1,60 @@
+.done {
+  padding: 4rem 0 2rem;
+  max-width: 760px;
+}
+.kicker {
+  color: var(--pink);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+.title {
+  margin: 0.6rem 0 1rem;
+  font-family: var(--font-display), Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(2.8rem, 9vw, 6.5rem);
+  line-height: 0.92;
+}
+.text {
+  margin: 0 0 2rem;
+  color: #c0c0c5;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.primary,
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0.8rem 1.6rem;
+  border: 2.5px solid #111;
+  border-radius: 12px;
+  font-family: var(--font-display), Impact, sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.primary {
+  background: var(--pink);
+  color: #111;
+  box-shadow: 0 0 18px rgba(255, 46, 147, 0.5);
+}
+.secondary {
+  background: #fff;
+  color: #111;
+}
+.primary:hover,
+.secondary:hover,
+.primary:focus-visible,
+.secondary:focus-visible {
+  transform: translateY(-3px);
+  outline: none;
+}
