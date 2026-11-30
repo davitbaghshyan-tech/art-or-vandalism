@@ -1,0 +1,142 @@
+.page {
+  min-height: 100vh;
+  padding: 105px 5vw 60px;
+  background:
+    radial-gradient(ellipse at 85% 5%, rgba(255, 46, 147, 0.12), transparent 35%),
+    radial-gradient(ellipse at 5% 60%, rgba(0, 229, 255, 0.06), transparent 35%),
+    var(--night);
+}
+.wrap {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.head {
+  margin-bottom: 1.2rem;
+}
+.kicker {
+  color: var(--pink);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-shadow: 0 0 15px rgba(255, 46, 147, 0.5);
+}
+.title {
+  margin: 0.5rem 0 0;
+  font-family: var(--font-display), Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(2.6rem, 8vw, 6rem);
+  line-height: 0.92;
+}
+.title em {
+  font-style: normal;
+  color: var(--pink);
+  font-size: 0.5em;
+  letter-spacing: 0.2em;
+  margin: 0 0.15em;
+}
+
+.progress {
+  height: 6px;
+  margin-top: 1.3rem;
+  background: #34343a;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  background: var(--pink);
+  box-shadow: 0 0 12px rgba(255, 46, 147, 0.7);
+  transition: width 0.5s ease;
+}
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.7rem 0 0;
+  color: #8c8c92;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 2.2rem;
+  margin-top: 1.5rem;
+  align-items: start;
+}
+.panel {
+  position: sticky;
+  top: 100px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+.link {
+  min-height: 44px;
+  padding: 0.6rem 0;
+  background: none;
+  border: 0;
+  color: #b4b4ba;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+}
+.link:hover:not(:disabled),
+.link:focus-visible {
+  color: var(--pink);
+  outline: none;
+}
+.link:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.status {
+  padding: 5rem 0;
+  text-align: center;
+  color: #aaa;
+  font-size: 1.1rem;
+}
+.retry {
+  margin-left: 0.6rem;
+  padding: 0.5rem 1rem;
+  background: var(--pink);
+  color: #111;
+  border: 2px solid #111;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.error {
+  margin: 1rem 0 0;
+  padding: 0.8rem 1rem;
+  background: rgba(255, 70, 70, 0.12);
+  border: 1px solid rgba(255, 90, 90, 0.5);
+  border-radius: 6px;
+  color: #ffb4b4;
+}
+
+@media (max-width: 900px) {
+  .stage {
+    grid-template-columns: 1fr;
+    gap: 1.3rem;
+  }
+  .panel {
+    position: static;
+  }
+}
+@media (max-width: 720px) {
+  .page {
+    padding-top: 92px;
+  }
+}

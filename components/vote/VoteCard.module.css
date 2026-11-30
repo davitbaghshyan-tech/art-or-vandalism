@@ -1,0 +1,45 @@
+.card {
+  min-width: 0;
+}
+.frame {
+  position: relative;
+  height: clamp(260px, 62vh, 660px);
+  background: #0e0e10;
+  border: 1px solid #3a3a3f;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+.info {
+  padding: 1.1rem 0 0;
+}
+.meta {
+  color: #8c8c92;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.meta b {
+  color: var(--pink);
+}
+.name {
+  margin: 0.35rem 0 0.5rem;
+  font-family: var(--font-display), Impact, sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+.text {
+  margin: 0;
+  max-width: 560px;
+  color: #b0b0b5;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .frame {
+    height: clamp(240px, 46vh, 520px);
+  }
+}

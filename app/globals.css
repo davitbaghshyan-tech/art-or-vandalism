@@ -1,0 +1,24 @@
+/* Global styles only: reset, colors, base text. Everything else lives next to its component. */
+:root {
+  color-scheme: dark;
+  --ink: #fff;
+  --pink: #ff2e93;
+  --night: #1b1b1e;
+  --card: #27272b;
+  --grey: #3a3a3f;
+  --font-display: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+--font-body: "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--night, #1b1b1e);
+  color: var(--ink, #fff);
+  font-family: var(--font-body), "Helvetica Neue", Arial, sans-serif;
+}
+a { color: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}

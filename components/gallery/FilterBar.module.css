@@ -1,0 +1,96 @@
+.wrap {
+  max-width: 1500px;
+  margin: 2.4rem auto 0;
+}
+.label {
+  display: block;
+  margin-bottom: 0.9rem;
+  color: #777;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 0.9rem;
+  padding: 0.6rem 0;
+}
+
+/* every button starts with its own small tilt, left or right */
+.filter:nth-child(4n + 1) { --tilt: -2deg; }
+.filter:nth-child(4n + 2) { --tilt: 2.5deg; }
+.filter:nth-child(4n + 3) { --tilt: -1deg; }
+.filter:nth-child(4n + 4) { --tilt: 3deg; }
+
+.filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 46px;
+  padding: 0.65rem 1.1rem;
+  background: rgba(255, 255, 255, 0.03);
+  color: #ccc;
+  border: 1.5px solid #4a4a4f;
+  border-radius: 4px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s, color 0.2s, background 0.2s;
+}
+.filter:hover,
+.filter:hover,
+.filter:focus-visible {
+  color: #fff;
+  border-color: var(--pink);
+  box-shadow: 4px 4px 0 var(--pink);
+  outline: none;
+}ssssssssssssssssssss
+
+.count {
+  min-width: 1.6rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.68rem;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+/* picked button: turns 15 degrees to the left (change -15deg to any angle you like) */
+.active,
+.active:hover,
+.active:focus-visible {
+  background: var(--pink);
+  color: #111;
+  border-color: var(--pink);
+  box-shadow: 4px 4px 0 #000;
+}
+.active .count {
+  background: transparent;
+  color: #111;
+}
+/* phones: one swipeable row */
+@media (max-width: 720px) {
+  .wrap {
+    margin-top: 1.8rem;
+  }
+  .bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0 -5vw;
+    padding: 1.1rem 5vw 1.3rem;
+    scrollbar-width: none;
+  }
+  .bar::-webkit-scrollbar {
+    display: none;
+  }
+  .filter {
+    flex: 0 0 auto;
+  }
+}

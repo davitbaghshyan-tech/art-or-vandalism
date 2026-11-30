@@ -1,0 +1,5 @@
+.footer {
+  padding: 3rem 1.2rem calc(3rem + env(safe-area-inset-bottom, 0px));
+  text-align: center;
+  color: #9a9aa0;
+}
