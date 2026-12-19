@@ -46,7 +46,7 @@ export default function GalleryHeader({ total }) {
         </div>
 
         <a
-          href="https://streetartcities.com/"
+          href="https://streetartcities.com/cities/paris"
           target="_blank"
           rel="noopener noreferrer"
           className={s.feature}
